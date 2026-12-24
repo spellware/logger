@@ -1,6 +1,6 @@
 {
   "name": "@spellware/logger",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "SpellWare's logging package, which pipes logs, errors and metrics to our alerting server.",
   "type": "module",
   "main": "prod/index.js",
