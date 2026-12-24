@@ -22,10 +22,11 @@
   },
   "homepage": "https://git.nhcarrigan.com/nhcarrigan/logger",
   "devDependencies": {
-    "@nhcarrigan/eslint-config": "5.1.0",
-    "@nhcarrigan/typescript-config": "4.0.0",
-    "@types/node": "22.13.1",
-    "eslint": "9.20.0",
-    "typescript": "5.7.3"
+    "@nhcarrigan/eslint-config": "7.0.0",
+    "@nhcarrigan/typescript-config": "6.0.0",
+    "@types/node": "26.6.12",
+    "@typescript/native": "npm:typescript@7.0.2",
+    "eslint": "10.17.0",
+    "typescript": "npm:@typescript/typescript6@6.0.2"
   }
 }

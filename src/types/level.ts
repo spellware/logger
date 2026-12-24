@@ -1,6 +1,6 @@
 /**
- * @copyright nhcarrigan
- * @license Naomi's Public License
+ * @copyright SpellWare
+ * @license SpellWare License
  * @author Naomi Carrigan
  */
 

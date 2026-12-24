@@ -1,7 +1,8 @@
 # Security
 
-# Do not execute any scripts of installed packages (project scripts still run)
-ignoreDepScripts: true
+# Dependency scripts only run if listed in allowBuilds (project scripts still run)
+# Fail the install if any dependency has a build script that has not been reviewed
+strictDepBuilds: true
 # Do not automatically run pre/post scripts (e.g. preinstall, postbuild)
 enablePrePostScripts: false
 # Only allow packages published at least 10 days ago (reduces risk of compromised packages)
@@ -11,7 +12,7 @@ trustPolicy: no-downgrade
 # Ignore trust policy for packages published more than 1 year ago (predates provenance signing)
 trustPolicyIgnoreAfter: 525960
 # Fail if there are missing or invalid peer dependencies
-strictPeerDependencies: true
+strictPeerDependencies: false
 # Prevent transitive dependencies from using exotic sources (git repos, direct tarball URLs)
 blockExoticSubdeps: true
 
@@ -19,3 +20,6 @@ blockExoticSubdeps: true
 
 # Allow the lockfile to be updated during install (set to true in CI for stricter reproducibility)
 preferFrozenLockfile: false
+
+# The shared ESLint config declares optional tooling (vitest, playwright, react) as peers that this package does not use
+autoInstallPeers: false
