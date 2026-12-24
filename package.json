@@ -1,7 +1,7 @@
 {
   "name": "@spellware/logger",
   "version": "0.0.0",
-  "description": "Our custom logging package, which pipes logs to our alerts server.",
+  "description": "SpellWare's logging package, which pipes logs, errors and metrics to our alerting server.",
   "type": "module",
   "main": "prod/index.js",
   "scripts": {
@@ -12,15 +12,19 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://git.nhcarrigan.com/nhcarrigan/logger.git"
+    "url": "https://github.com/spellware/logger.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "See license in LICENSE.md",
+  "keywords": [
+    "logging",
+    "alerts",
+    "typescript"
+  ],
+  "author": "Naomi Carrigan",
+  "license": "SEE LICENSE IN https://docs.spellware.dev/legal/license/",
   "bugs": {
-    "url": "https://git.nhcarrigan.com/nhcarrigan/logger/issues"
+    "url": "https://github.com/spellware/logger/issues"
   },
-  "homepage": "https://git.nhcarrigan.com/nhcarrigan/logger",
+  "homepage": "https://docs.spellware.dev/projects/logger/",
   "devDependencies": {
     "@spellware/eslint-config": "npm:@nhcarrigan/eslint-config@7.0.0",
     "@spellware/typescript-config": "npm:@nhcarrigan/typescript-config@6.0.0",

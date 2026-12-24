@@ -1,5 +1,5 @@
-import NaomisConfig from "@spellware/eslint-config";
+import SpellWareConfig from "@spellware/eslint-config";
 
 export default [
-    ...NaomisConfig
+    ...SpellWareConfig
 ]

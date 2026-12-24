@@ -24,7 +24,7 @@ export class Logger {
     private readonly token: string,
     url?: string,
   ) {
-    this.url = url ?? "https://alerts.nhcarrigan.com";
+    this.url = url ?? "https://alerts.spellware.dev";
   }
 
   /**
