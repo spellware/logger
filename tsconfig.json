@@ -1,5 +1,5 @@
 {
-    "extends": "@nhcarrigan/typescript-config",
+    "extends": "@spellware/typescript-config",
     "compilerOptions": {
         "rootDir": "./src",
         "outDir": "./prod",

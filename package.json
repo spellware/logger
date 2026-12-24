@@ -1,5 +1,5 @@
 {
-  "name": "@nhcarrigan/logger",
+  "name": "@spellware/logger",
   "version": "0.0.0",
   "description": "Our custom logging package, which pipes logs to our alerts server.",
   "type": "module",
@@ -22,8 +22,8 @@
   },
   "homepage": "https://git.nhcarrigan.com/nhcarrigan/logger",
   "devDependencies": {
-    "@nhcarrigan/eslint-config": "7.0.0",
-    "@nhcarrigan/typescript-config": "6.0.0",
+    "@spellware/eslint-config": "npm:@nhcarrigan/eslint-config@7.0.0",
+    "@spellware/typescript-config": "npm:@nhcarrigan/typescript-config@6.0.0",
     "@types/node": "26.6.12",
     "@typescript/native": "npm:typescript@7.0.2",
     "eslint": "10.17.0",
